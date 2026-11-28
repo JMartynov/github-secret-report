@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### Korean-Lawnmower/fisa05-weather-api
+
+**URL:** https://github.com/Korean-Lawnmower/fisa05-weather-api.git
+
+- **Files Scanned:** 15586
+- **Branches:** 1
+- **Size:** 5.4M
+- **Duration:** 2.89s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
