@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### dev-hojun-yoon/weather-api
+
+**URL:** https://github.com/dev-hojun-yoon/weather-api.git
+
+- **Files Scanned:** 15871
+- **Branches:** 1
+- **Size:** 5.9M
+- **Duration:** 2.79s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
