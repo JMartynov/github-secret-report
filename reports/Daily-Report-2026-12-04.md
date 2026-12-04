@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### De-Par/IDet
+
+**URL:** https://github.com/De-Par/IDet.git
+
+- **Files Scanned:** 863
+- **Branches:** 2
+- **Size:** 1.8G
+- **Duration:** 3.62s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
