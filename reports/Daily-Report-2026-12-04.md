@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### ualib/agda-algebras
+
+**URL:** https://github.com/ualib/agda-algebras.git
+
+- **Files Scanned:** 18991
+- **Branches:** 19
+- **Size:** 74M
+- **Duration:** 52.73s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
