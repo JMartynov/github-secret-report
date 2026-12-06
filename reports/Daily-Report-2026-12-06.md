@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### myhomegames/myhomegames-web
+
+**URL:** https://github.com/myhomegames/myhomegames-web.git
+
+- **Files Scanned:** 8585
+- **Branches:** 6
+- **Size:** 337M
+- **Duration:** 270.78s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
