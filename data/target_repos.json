@@ -141378,5 +141378,105 @@
         "name": "huizhufah/demo",
         "url": "https://github.com/huizhufah/demo.git",
         "status": "Hasn't yet validated"
+    },
+    {
+        "name": "svyatov/agent-toolkit",
+        "url": "https://github.com/svyatov/agent-toolkit.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "ryanspletzer/mcp-client-server-jwt-issuance-and-validation",
+        "url": "https://github.com/ryanspletzer/mcp-client-server-jwt-issuance-and-validation.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "gy15901580825/at_helper_cli",
+        "url": "https://github.com/gy15901580825/at_helper_cli.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "truckie47/wordfreq-cli",
+        "url": "https://github.com/truckie47/wordfreq-cli.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "TomasDevs/animbench",
+        "url": "https://github.com/TomasDevs/animbench.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "FlyCockpit/skywrite",
+        "url": "https://github.com/FlyCockpit/skywrite.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "UtshaBasak/Prohori",
+        "url": "https://github.com/UtshaBasak/Prohori.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Winter-Harris-Engineering/S2D",
+        "url": "https://github.com/Winter-Harris-Engineering/S2D.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "f3546h/tokcount",
+        "url": "https://github.com/f3546h/tokcount.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Enigmancrack/rorch",
+        "url": "https://github.com/Enigmancrack/rorch.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "ordewell/ordewell",
+        "url": "https://github.com/ordewell/ordewell.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "mythiclong/PolinexClient-Reborn",
+        "url": "https://github.com/mythiclong/PolinexClient-Reborn.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "roni200420/conciliador-pedagios",
+        "url": "https://github.com/roni200420/conciliador-pedagios.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "robertazzopardi/t7s",
+        "url": "https://github.com/robertazzopardi/t7s.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "thejosh00/cloudgpu",
+        "url": "https://github.com/thejosh00/cloudgpu.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "martinpolacek/Orch",
+        "url": "https://github.com/martinpolacek/Orch.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "ladislamov/prouter-cli",
+        "url": "https://github.com/ladislamov/prouter-cli.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "musikhood/auth-client-bundle",
+        "url": "https://github.com/musikhood/auth-client-bundle.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "JerryDFT/openwrt-client-qos",
+        "url": "https://github.com/JerryDFT/openwrt-client-qos.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "theholocron/cli-template",
+        "url": "https://github.com/theholocron/cli-template.git",
+        "status": "Hasn't yet validated"
     }
 ]

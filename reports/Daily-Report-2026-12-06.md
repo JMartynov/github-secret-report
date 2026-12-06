@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### makefu/audio-scripts
+
+**URL:** https://github.com/makefu/audio-scripts.git
+
+- **Files Scanned:** 85
+- **Branches:** 1
+- **Size:** 504K
+- **Duration:** 0.07s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
