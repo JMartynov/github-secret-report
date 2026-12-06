@@ -141183,5 +141183,100 @@
         "name": "truvity/pdf",
         "url": "https://github.com/truvity/pdf.git",
         "status": "Hasn't yet validated"
+    },
+    {
+        "name": "swack-tools/tuya-re",
+        "url": "https://github.com/swack-tools/tuya-re.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "cyfrworks/cyfr",
+        "url": "https://github.com/cyfrworks/cyfr.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "lvlup-sw/remit",
+        "url": "https://github.com/lvlup-sw/remit.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "yacinedesign/clips-speed",
+        "url": "https://github.com/yacinedesign/clips-speed.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Lyco-team/lilyco-game",
+        "url": "https://github.com/Lyco-team/lilyco-game.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "ugurboz/openchef",
+        "url": "https://github.com/ugurboz/openchef.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "aequitas-labs/lobstah",
+        "url": "https://github.com/aequitas-labs/lobstah.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Tam-ma/tamma-desktop",
+        "url": "https://github.com/Tam-ma/tamma-desktop.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "ishan101/backupwatch",
+        "url": "https://github.com/ishan101/backupwatch.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "jdonosoi-spec/lechugaitor-65990-clipete",
+        "url": "https://github.com/jdonosoi-spec/lechugaitor-65990-clipete.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Mr-aria/Archi-Clinet",
+        "url": "https://github.com/Mr-aria/Archi-Clinet.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "OpenPresentation/opf",
+        "url": "https://github.com/OpenPresentation/opf.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "manit6752025/EMBER-Client",
+        "url": "https://github.com/manit6752025/EMBER-Client.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "maulanashalihin/fondasi-cli",
+        "url": "https://github.com/maulanashalihin/fondasi-cli.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "bde-labs/namespace-slot-check",
+        "url": "https://github.com/bde-labs/namespace-slot-check.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "SergioAlexo/rb-exp",
+        "url": "https://github.com/SergioAlexo/rb-exp.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "entanglings/feint-client-launcher",
+        "url": "https://github.com/entanglings/feint-client-launcher.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "lance0/xfr",
+        "url": "https://github.com/lance0/xfr.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Goldbach-Proofs/goldbach-proofs-cli",
+        "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli.git",
+        "status": "Hasn't yet validated"
     }
 ]
