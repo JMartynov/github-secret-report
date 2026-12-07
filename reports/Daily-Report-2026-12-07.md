@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### overextended/ox_lib
+
+**URL:** https://github.com/overextended/ox_lib.git
+
+- **Files Scanned:** 3722
+- **Branches:** 4
+- **Size:** 13M
+- **Duration:** 5.01s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
