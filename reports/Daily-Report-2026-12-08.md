@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### msulibrary/viewfinder-responsible-ai
+
+**URL:** https://github.com/msulibrary/viewfinder-responsible-ai.git
+
+- **Files Scanned:** 34
+- **Branches:** 1
+- **Size:** 2.4M
+- **Duration:** 0.14s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
