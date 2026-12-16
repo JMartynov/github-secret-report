@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### hayeon-choi03/fisa05-weather-api
+
+**URL:** https://github.com/hayeon-choi03/fisa05-weather-api.git
+
+- **Files Scanned:** 21065
+- **Branches:** 1
+- **Size:** 6.3M
+- **Duration:** 3.83s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
