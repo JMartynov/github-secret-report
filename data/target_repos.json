@@ -143343,5 +143343,100 @@
         "name": "tensoli/hdf5",
         "url": "https://github.com/tensoli/hdf5.git",
         "status": "Hasn't yet validated"
+    },
+    {
+        "name": "LouiV2/RealTravel",
+        "url": "https://github.com/LouiV2/RealTravel.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "kevinruizl-dev/n8n-webhook-lab",
+        "url": "https://github.com/kevinruizl-dev/n8n-webhook-lab.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Hot-Beam-Productions/hotbeam-website",
+        "url": "https://github.com/Hot-Beam-Productions/hotbeam-website.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "viktor-shcherb/junkfilter",
+        "url": "https://github.com/viktor-shcherb/junkfilter.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "TXSRP/RedFCU.web",
+        "url": "https://github.com/TXSRP/RedFCU.web.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "kcjunkhaulers/website",
+        "url": "https://github.com/kcjunkhaulers/website.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "igle81/hoy-datos",
+        "url": "https://github.com/igle81/hoy-datos.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "tommyflora/SubPro-Website",
+        "url": "https://github.com/tommyflora/SubPro-Website.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "thatacebreaker-beep/radiusmon-python",
+        "url": "https://github.com/thatacebreaker-beep/radiusmon-python.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "remarkablegames/solitaire",
+        "url": "https://github.com/remarkablegames/solitaire.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Omar-Tahir/the-verified-ai-brief-website",
+        "url": "https://github.com/Omar-Tahir/the-verified-ai-brief-website.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "yuliya-fomina-22/kursovai_web_shop",
+        "url": "https://github.com/yuliya-fomina-22/kursovai_web_shop.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "benrisma133/task-manager-vanilla",
+        "url": "https://github.com/benrisma133/task-manager-vanilla.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "agit8or1/pr0tect",
+        "url": "https://github.com/agit8or1/pr0tect.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "atousafarshadpour/classroom-activities",
+        "url": "https://github.com/atousafarshadpour/classroom-activities.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "VANTSGAMES/VANTSGames-web",
+        "url": "https://github.com/VANTSGAMES/VANTSGames-web.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "xouuxi/the-girlss",
+        "url": "https://github.com/xouuxi/the-girlss.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Gazz-Stripbolt/spacetimedb-webhooks",
+        "url": "https://github.com/Gazz-Stripbolt/spacetimedb-webhooks.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "StephanBaartz/post",
+        "url": "https://github.com/StephanBaartz/post.git",
+        "status": "Hasn't yet validated"
     }
 ]

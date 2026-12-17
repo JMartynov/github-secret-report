@@ -60,3 +60,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### arn0ld87/agora
+
+**URL:** https://github.com/arn0ld87/agora.git
+
+- **Files Scanned:** 18781
+- **Branches:** 130
+- **Size:** 178M
+- **Duration:** 235.13s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
