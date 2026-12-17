@@ -46,3 +46,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### TaiwanVtuberData/TaiwanVTuberTrackingDataJson
+
+**URL:** https://github.com/TaiwanVtuberData/TaiwanVTuberTrackingDataJson.git
+
+- **Files Scanned:** 0
+- **Branches:** 1
+- **Size:** 1.1G
+- **Duration:** 1800s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
