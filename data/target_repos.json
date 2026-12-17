@@ -142958,5 +142958,105 @@
         "name": "jbsky/traefik-hardened",
         "url": "https://github.com/jbsky/traefik-hardened.git",
         "status": "Hasn't yet validated"
+    },
+    {
+        "name": "JFAquinoPando/fs-5-tt-31",
+        "url": "https://github.com/JFAquinoPando/fs-5-tt-31.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Kevinhewenkai/backend-learning",
+        "url": "https://github.com/Kevinhewenkai/backend-learning.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "BC-Biodiversity-Network/BCBN-Biodiversity-Dashboard",
+        "url": "https://github.com/BC-Biodiversity-Network/BCBN-Biodiversity-Dashboard.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "ruppenthalJVdev/study-journal",
+        "url": "https://github.com/ruppenthalJVdev/study-journal.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "jdlzo/proyecto-arquitectura-backend",
+        "url": "https://github.com/jdlzo/proyecto-arquitectura-backend.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "chromvoid/bro",
+        "url": "https://github.com/chromvoid/bro.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "ThaynaraSan128/gestao-pedidos-backend",
+        "url": "https://github.com/ThaynaraSan128/gestao-pedidos-backend.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "nativeview/nativeview",
+        "url": "https://github.com/nativeview/nativeview.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "JoNil/typelisp",
+        "url": "https://github.com/JoNil/typelisp.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Cuvara/rpg-mmo-server",
+        "url": "https://github.com/Cuvara/rpg-mmo-server.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "lgy1027/intentkit",
+        "url": "https://github.com/lgy1027/intentkit.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Kai-Onikage/sea-logistics-backend",
+        "url": "https://github.com/Kai-Onikage/sea-logistics-backend.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "khvylyna/moment-of-honor-cms",
+        "url": "https://github.com/khvylyna/moment-of-honor-cms.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "tyleruploads/tnchess",
+        "url": "https://github.com/tyleruploads/tnchess.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "gomlx/compute",
+        "url": "https://github.com/gomlx/compute.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "HungGithubUser/reliable-backend",
+        "url": "https://github.com/HungGithubUser/reliable-backend.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "ybsrinivasa/rootstalk-backend",
+        "url": "https://github.com/ybsrinivasa/rootstalk-backend.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "DineshSunny/VizagJamHub",
+        "url": "https://github.com/DineshSunny/VizagJamHub.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "smresponsibilities/smresponsibilities.github.io",
+        "url": "https://github.com/smresponsibilities/smresponsibilities.github.io.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "hlii-ai/orangekit",
+        "url": "https://github.com/hlii-ai/orangekit.git",
+        "status": "Hasn't yet validated"
     }
 ]
