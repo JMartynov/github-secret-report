@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### LuckyYa0816/Media_Api
+
+**URL:** https://github.com/LuckyYa0816/Media_Api.git
+
+- **Files Scanned:** 3612
+- **Branches:** 1
+- **Size:** 19M
+- **Duration:** 6.02s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
