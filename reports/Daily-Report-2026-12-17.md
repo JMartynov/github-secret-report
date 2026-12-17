@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### YasuakiOmokawa/oura-mcp
+
+**URL:** https://github.com/YasuakiOmokawa/oura-mcp.git
+
+- **Files Scanned:** 449
+- **Branches:** 30
+- **Size:** 1.4M
+- **Duration:** 1.49s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
