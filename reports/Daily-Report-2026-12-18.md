@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### TeamXquisite/map-api
+
+**URL:** https://github.com/TeamXquisite/map-api.git
+
+- **Files Scanned:** 3930
+- **Branches:** 1
+- **Size:** 42M
+- **Duration:** 6.12s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+

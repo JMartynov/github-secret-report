@@ -143613,5 +143613,100 @@
         "name": "VeliAhmedov/demo-auth-client",
         "url": "https://github.com/VeliAhmedov/demo-auth-client.git",
         "status": "Hasn't yet validated"
+    },
+    {
+        "name": "ayoviev/smqp-client",
+        "url": "https://github.com/ayoviev/smqp-client.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "jinhuang712/pmo",
+        "url": "https://github.com/jinhuang712/pmo.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "rebeccali/climate-experiment-map",
+        "url": "https://github.com/rebeccali/climate-experiment-map.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "bobs-org/bob-cli--beads",
+        "url": "https://github.com/bobs-org/bob-cli--beads.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "lhajoosten/upkeep-bot",
+        "url": "https://github.com/lhajoosten/upkeep-bot.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Jombsh/Campus-Clinic",
+        "url": "https://github.com/Jombsh/Campus-Clinic.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Pedro-Araujo4/AgentOps",
+        "url": "https://github.com/Pedro-Araujo4/AgentOps.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "adorsys/keycloak-config-cli",
+        "url": "https://github.com/adorsys/keycloak-config-cli.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Trsitamskull/tether-ctl",
+        "url": "https://github.com/Trsitamskull/tether-ctl.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "sinsickworks/bu-ble-cli",
+        "url": "https://github.com/sinsickworks/bu-ble-cli.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "rudnerbjoern/SonicContour",
+        "url": "https://github.com/rudnerbjoern/SonicContour.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "norschel/AmazonMusicHistoryCleaner",
+        "url": "https://github.com/norschel/AmazonMusicHistoryCleaner.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "hussainalimfk-creator/agent-skills",
+        "url": "https://github.com/hussainalimfk-creator/agent-skills.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "QNIX-Dev/eligibility-antigravity-patcher",
+        "url": "https://github.com/QNIX-Dev/eligibility-antigravity-patcher.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "markusohlen/kl-dan",
+        "url": "https://github.com/markusohlen/kl-dan.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "flaviojussie-dev1/CLI-Proxy",
+        "url": "https://github.com/flaviojussie-dev1/CLI-Proxy.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "NecktiedHummingbird/clipmcp",
+        "url": "https://github.com/NecktiedHummingbird/clipmcp.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "ItsTatsuya/clipdat",
+        "url": "https://github.com/ItsTatsuya/clipdat.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "rusnino/homebrew-tap",
+        "url": "https://github.com/rusnino/homebrew-tap.git",
+        "status": "Hasn't yet validated"
     }
 ]
