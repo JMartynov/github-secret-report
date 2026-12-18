@@ -143708,5 +143708,95 @@
         "name": "rusnino/homebrew-tap",
         "url": "https://github.com/rusnino/homebrew-tap.git",
         "status": "Hasn't yet validated"
+    },
+    {
+        "name": "NoeliaOrsini/la-correspondencia-de-santa",
+        "url": "https://github.com/NoeliaOrsini/la-correspondencia-de-santa.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "llPancho/api-ceee",
+        "url": "https://github.com/llPancho/api-ceee.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "carloefrem/techtalks-pulseops",
+        "url": "https://github.com/carloefrem/techtalks-pulseops.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "rahuljhs/apiward-demo",
+        "url": "https://github.com/rahuljhs/apiward-demo.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "leohasa/banking-api-dotnet",
+        "url": "https://github.com/leohasa/banking-api-dotnet.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "danilais/api-cafeteria-uepb",
+        "url": "https://github.com/danilais/api-cafeteria-uepb.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "REMEXFULAP/remesita-sdks",
+        "url": "https://github.com/REMEXFULAP/remesita-sdks.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "mimimaikai33/rustdive",
+        "url": "https://github.com/mimimaikai33/rustdive.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "AlisanX17/Tlkhoon-Dns",
+        "url": "https://github.com/AlisanX17/Tlkhoon-Dns.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "AudiopodAI/audiopod-cookbook",
+        "url": "https://github.com/AudiopodAI/audiopod-cookbook.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "cloro-dev/meta-ai-scraper",
+        "url": "https://github.com/cloro-dev/meta-ai-scraper.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "anesthetised/acplause",
+        "url": "https://github.com/anesthetised/acplause.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "cloro-dev/chatgpt-scraper",
+        "url": "https://github.com/cloro-dev/chatgpt-scraper.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "adityab894/APIMiddleware",
+        "url": "https://github.com/adityab894/APIMiddleware.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Parmanandkuamr/employee-management-system",
+        "url": "https://github.com/Parmanandkuamr/employee-management-system.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "cemilparlar/ilan-api-veri",
+        "url": "https://github.com/cemilparlar/ilan-api-veri.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "crizstack/paycore",
+        "url": "https://github.com/crizstack/paycore.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "veragak/lanzarote-ocean-pipeline",
+        "url": "https://github.com/veragak/lanzarote-ocean-pipeline.git",
+        "status": "Hasn't yet validated"
     }
 ]
