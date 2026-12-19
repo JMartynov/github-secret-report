@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### gui200428/api-mugen-helper
+
+**URL:** https://github.com/gui200428/api-mugen-helper.git
+
+- **Files Scanned:** 111
+- **Branches:** 1
+- **Size:** 908K
+- **Duration:** 0.54s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
