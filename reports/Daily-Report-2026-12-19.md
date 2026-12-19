@@ -46,3 +46,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### Joaopdiasventura/Votrix
+
+**URL:** https://github.com/Joaopdiasventura/Votrix.git
+
+- **Files Scanned:** 55
+- **Branches:** 1
+- **Size:** 816K
+- **Duration:** 0.23s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
