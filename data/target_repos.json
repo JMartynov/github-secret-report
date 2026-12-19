@@ -144183,5 +144183,95 @@
         "name": "BOAZ-website/frontend_admin",
         "url": "https://github.com/BOAZ-website/frontend_admin.git",
         "status": "Hasn't yet validated"
+    },
+    {
+        "name": "IOExtend/DwgIO",
+        "url": "https://github.com/IOExtend/DwgIO.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "organum-lean/Organum",
+        "url": "https://github.com/organum-lean/Organum.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "progidyken-hub/BLUEWHALE",
+        "url": "https://github.com/progidyken-hub/BLUEWHALE.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "handijit/ui",
+        "url": "https://github.com/handijit/ui.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "RAAMVZ/ESP32-Coder",
+        "url": "https://github.com/RAAMVZ/ESP32-Coder.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "wwaldron/PhysicsLibrary",
+        "url": "https://github.com/wwaldron/PhysicsLibrary.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "garrettw/php-arch-skills",
+        "url": "https://github.com/garrettw/php-arch-skills.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "MitsubishiCN105ESPHome/MitsubishiCN105ESPHome",
+        "url": "https://github.com/MitsubishiCN105ESPHome/MitsubishiCN105ESPHome.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Plitz135/crosspoint-x3",
+        "url": "https://github.com/Plitz135/crosspoint-x3.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "lyh20073/orca-intelligent-ui",
+        "url": "https://github.com/lyh20073/orca-intelligent-ui.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "case-node/CaaseSorter",
+        "url": "https://github.com/case-node/CaaseSorter.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "benelabs/crucible",
+        "url": "https://github.com/benelabs/crucible.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Rio77/DeckRec-Pro",
+        "url": "https://github.com/Rio77/DeckRec-Pro.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "azurekiln2333/azurekiln-webui",
+        "url": "https://github.com/azurekiln2333/azurekiln-webui.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "livetemplate/client",
+        "url": "https://github.com/livetemplate/client.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "ATOMNFT/ESP32-UI-Kit",
+        "url": "https://github.com/ATOMNFT/ESP32-UI-Kit.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "dvxzr/poe2-valtrix",
+        "url": "https://github.com/dvxzr/poe2-valtrix.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "therealparmesh/Bindery",
+        "url": "https://github.com/therealparmesh/Bindery.git",
+        "status": "Hasn't yet validated"
     }
 ]
