@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### jg-noncelogic/rove-upptime
+
+**URL:** https://github.com/jg-noncelogic/rove-upptime.git
+
+- **Files Scanned:** 1645
+- **Branches:** 2
+- **Size:** 7.1M
+- **Duration:** 1.36s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
