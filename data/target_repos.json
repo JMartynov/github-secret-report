@@ -144358,5 +144358,95 @@
         "name": "andrezorzo/zorzo-api",
         "url": "https://github.com/andrezorzo/zorzo-api.git",
         "status": "Hasn't yet validated"
+    },
+    {
+        "name": "lcharanteja999-web/Student-Managment-Backend",
+        "url": "https://github.com/lcharanteja999-web/Student-Managment-Backend.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "nahshalmeethal/filevault-secure-vault",
+        "url": "https://github.com/nahshalmeethal/filevault-secure-vault.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Crux-xurC/tezcatlipoca",
+        "url": "https://github.com/Crux-xurC/tezcatlipoca.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "mosammotarifa/pizzahub-backend",
+        "url": "https://github.com/mosammotarifa/pizzahub-backend.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "InventorINTP/shortform-hook-extractor",
+        "url": "https://github.com/InventorINTP/shortform-hook-extractor.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "andile593/Sparkles-Sphere-website-",
+        "url": "https://github.com/andile593/Sparkles-Sphere-website-.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "GetFelix/felixd",
+        "url": "https://github.com/GetFelix/felixd.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "navneetsharma212006/Aetheris",
+        "url": "https://github.com/navneetsharma212006/Aetheris.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "azouz-coder/crm-api",
+        "url": "https://github.com/azouz-coder/crm-api.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "AbhiMane07012000/TaskBackend",
+        "url": "https://github.com/AbhiMane07012000/TaskBackend.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "adam6446654/RideFlow",
+        "url": "https://github.com/adam6446654/RideFlow.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "angelicasaenz/angelicasaenz",
+        "url": "https://github.com/angelicasaenz/angelicasaenz.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Edufurtherhq/edufurtherbe",
+        "url": "https://github.com/Edufurtherhq/edufurtherbe.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "pm-easy-pro/easypro_backend",
+        "url": "https://github.com/pm-easy-pro/easypro_backend.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "vibeunion/svadmin",
+        "url": "https://github.com/vibeunion/svadmin.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "williamkray/maubot-calendar",
+        "url": "https://github.com/williamkray/maubot-calendar.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "k1shor/learners-backend",
+        "url": "https://github.com/k1shor/learners-backend.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "drawat123/backend-learning",
+        "url": "https://github.com/drawat123/backend-learning.git",
+        "status": "Hasn't yet validated"
     }
 ]
