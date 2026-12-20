@@ -60,3 +60,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### ADiaz009/SistemaPedidosYa
+
+**URL:** https://github.com/ADiaz009/SistemaPedidosYa.git
+
+- **Files Scanned:** 81
+- **Branches:** 1
+- **Size:** 564K
+- **Duration:** 0.06s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
