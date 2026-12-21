@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### abishkar123/Resume-optimization-api
+
+**URL:** https://github.com/abishkar123/Resume-optimization-api.git
+
+- **Files Scanned:** 226
+- **Branches:** 17
+- **Size:** 1.8M
+- **Duration:** 1.87s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
