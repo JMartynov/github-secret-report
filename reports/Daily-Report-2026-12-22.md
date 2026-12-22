@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### starkarthikr/crowdstrike-latest-news
+
+**URL:** https://github.com/starkarthikr/crowdstrike-latest-news.git
+
+- **Files Scanned:** 1623
+- **Branches:** 15
+- **Size:** 960K
+- **Duration:** 2.31s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
