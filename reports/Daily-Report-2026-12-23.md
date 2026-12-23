@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### abdurrahmankayaart/abdurrahmankaya-website
+
+**URL:** https://github.com/abdurrahmankayaart/abdurrahmankaya-website.git
+
+- **Files Scanned:** 127
+- **Branches:** 2
+- **Size:** 536K
+- **Duration:** 0.18s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
