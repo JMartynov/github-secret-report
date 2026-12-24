@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### matijortiz/matijortiz.github.io
+
+**URL:** https://github.com/matijortiz/matijortiz.github.io.git
+
+- **Files Scanned:** 10465
+- **Branches:** 1
+- **Size:** 228M
+- **Duration:** 26.31s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
