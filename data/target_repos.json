@@ -145828,5 +145828,100 @@
         "name": "Helber10/api-lab1-8189",
         "url": "https://github.com/Helber10/api-lab1-8189.git",
         "status": "Hasn't yet validated"
+    },
+    {
+        "name": "facturino/facturino-php",
+        "url": "https://github.com/facturino/facturino-php.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "dy020093/kline-trainer",
+        "url": "https://github.com/dy020093/kline-trainer.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "h1r0-m/micrograd",
+        "url": "https://github.com/h1r0-m/micrograd.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "JohnTapir/App-Library",
+        "url": "https://github.com/JohnTapir/App-Library.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "amsterdan-dev/tucanuvem-library",
+        "url": "https://github.com/amsterdan-dev/tucanuvem-library.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "anlijun/awesome-CAE-software",
+        "url": "https://github.com/anlijun/awesome-CAE-software.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "mannoj93-spec/jbm-desk-data",
+        "url": "https://github.com/mannoj93-spec/jbm-desk-data.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "detain/phlix-plugin-anilist",
+        "url": "https://github.com/detain/phlix-plugin-anilist.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "PerfectWin7777/rockcompass",
+        "url": "https://github.com/PerfectWin7777/rockcompass.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "carpentry-org/http",
+        "url": "https://github.com/carpentry-org/http.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Richard-Lynch/template-core",
+        "url": "https://github.com/Richard-Lynch/template-core.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "nix-caisson/caisson",
+        "url": "https://github.com/nix-caisson/caisson.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "0Reliance/glassy-companion",
+        "url": "https://github.com/0Reliance/glassy-companion.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "crystallabs/virtualdate",
+        "url": "https://github.com/crystallabs/virtualdate.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "facturino/facturino-node",
+        "url": "https://github.com/facturino/facturino-node.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "facturino/facturino-go",
+        "url": "https://github.com/facturino/facturino-go.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "legibet/attacca",
+        "url": "https://github.com/legibet/attacca.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Stanley-Lee-glitch/AstroCanvas",
+        "url": "https://github.com/Stanley-Lee-glitch/AstroCanvas.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Sushruth17/safesend",
+        "url": "https://github.com/Sushruth17/safesend.git",
+        "status": "Hasn't yet validated"
     }
 ]

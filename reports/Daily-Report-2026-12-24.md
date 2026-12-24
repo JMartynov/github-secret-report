@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### MauroProto/badger
+
+**URL:** https://github.com/MauroProto/badger.git
+
+- **Files Scanned:** 772
+- **Branches:** 2
+- **Size:** 13M
+- **Duration:** 95.17s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
