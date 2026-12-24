@@ -46,3 +46,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### Crash0v3rr1d3/web
+
+**URL:** https://github.com/Crash0v3rr1d3/web.git
+
+- **Files Scanned:** 88399
+- **Branches:** 1
+- **Size:** 168M
+- **Duration:** 498.57s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
