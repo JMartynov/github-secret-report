@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### gowtham1809/FoodOrdering-Ui
+
+**URL:** https://github.com/gowtham1809/FoodOrdering-Ui.git
+
+- **Files Scanned:** 81
+- **Branches:** 1
+- **Size:** 6.3M
+- **Duration:** 0.25s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
