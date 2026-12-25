@@ -46,3 +46,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### jordiangladavilla-oss/crossfit-lamola-web
+
+**URL:** https://github.com/jordiangladavilla-oss/crossfit-lamola-web.git
+
+- **Files Scanned:** 1257
+- **Branches:** 1
+- **Size:** 88M
+- **Duration:** 7.07s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
