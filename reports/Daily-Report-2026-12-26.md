@@ -46,3 +46,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### PANJA-ABHISHEK/vaxcare-project
+
+**URL:** https://github.com/PANJA-ABHISHEK/vaxcare-project.git
+
+- **Files Scanned:** 206
+- **Branches:** 1
+- **Size:** 3.5M
+- **Duration:** 0.43s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
