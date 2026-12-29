@@ -147538,5 +147538,80 @@
         "name": "AM-Digital-Research-Environment/amira-mcp-server",
         "url": "https://github.com/AM-Digital-Research-Environment/amira-mcp-server.git",
         "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Joshua-Data-Wizard/PyRealEstate",
+        "url": "https://github.com/Joshua-Data-Wizard/PyRealEstate.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "kyleshrader/twitch-drop-collector",
+        "url": "https://github.com/kyleshrader/twitch-drop-collector.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "testyfishy/personal-library",
+        "url": "https://github.com/testyfishy/personal-library.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "xmip-io/xmip-core-observe-otlp",
+        "url": "https://github.com/xmip-io/xmip-core-observe-otlp.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "miles-nz/rotation",
+        "url": "https://github.com/miles-nz/rotation.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "people-post/pp-cpp-mesh",
+        "url": "https://github.com/people-post/pp-cpp-mesh.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "MrEldin/seenlab-sdks",
+        "url": "https://github.com/MrEldin/seenlab-sdks.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "thomasfosterau/effect-connect",
+        "url": "https://github.com/thomasfosterau/effect-connect.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "tcarmody/humanist",
+        "url": "https://github.com/tcarmody/humanist.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "JarryShaw/PyPCAPKit",
+        "url": "https://github.com/JarryShaw/PyPCAPKit.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "viell-dev/slop-media-organizer",
+        "url": "https://github.com/viell-dev/slop-media-organizer.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "Shawn-Xiao40/utsc-room-tracker",
+        "url": "https://github.com/Shawn-Xiao40/utsc-room-tracker.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "czearing/deck",
+        "url": "https://github.com/czearing/deck.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "akivagutnicki-crypto/akiva-halachah-library",
+        "url": "https://github.com/akivagutnicki-crypto/akiva-halachah-library.git",
+        "status": "Hasn't yet validated"
+    },
+    {
+        "name": "BlueRival/gimble-hubspot-connector",
+        "url": "https://github.com/BlueRival/gimble-hubspot-connector.git",
+        "status": "Hasn't yet validated"
     }
 ]
