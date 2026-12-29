@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### cursorless-dev/talon-tools
+
+**URL:** https://github.com/cursorless-dev/talon-tools.git
+
+- **Files Scanned:** 974
+- **Branches:** 1
+- **Size:** 2.5M
+- **Duration:** 2.69s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
