@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### lbsa71/tales
+
+**URL:** https://github.com/lbsa71/tales.git
+
+- **Files Scanned:** 1779
+- **Branches:** 2
+- **Size:** 224M
+- **Duration:** 20.72s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
