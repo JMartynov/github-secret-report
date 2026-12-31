@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### Jesssullivan/oauth-mux
+
+**URL:** https://github.com/Jesssullivan/oauth-mux.git
+
+- **Files Scanned:** 7991
+- **Branches:** 72
+- **Size:** 46M
+- **Duration:** 94.19s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
