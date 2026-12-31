@@ -46,3 +46,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### vanterx/sqlserver-dba-scripts
+
+**URL:** https://github.com/vanterx/sqlserver-dba-scripts.git
+
+- **Files Scanned:** 363
+- **Branches:** 1
+- **Size:** 11M
+- **Duration:** 0.37s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
