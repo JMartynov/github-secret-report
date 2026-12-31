@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### amr-sanad/Halal-Stocks
+
+**URL:** https://github.com/amr-sanad/Halal-Stocks.git
+
+- **Files Scanned:** 65
+- **Branches:** 1
+- **Size:** 376K
+- **Duration:** 0.11s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
