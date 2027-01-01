@@ -32,3 +32,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### Fritte91/bkkboost-tools
+
+**URL:** https://github.com/Fritte91/bkkboost-tools.git
+
+- **Files Scanned:** 109
+- **Branches:** 2
+- **Size:** 9.6M
+- **Duration:** 0.44s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
