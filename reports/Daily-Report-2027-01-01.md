@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### ionut-t/bark
+
+**URL:** https://github.com/ionut-t/bark.git
+
+- **Files Scanned:** 3111
+- **Branches:** 4
+- **Size:** 12M
+- **Duration:** 9.5s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
