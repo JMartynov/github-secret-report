@@ -18,3 +18,17 @@ This report is updated hourly. Cumulative totals are generated at the end of the
 
 ---
 
+### openstack-k8s-operators/lib-common
+
+**URL:** https://github.com/openstack-k8s-operators/lib-common.git
+
+- **Files Scanned:** 3213
+- **Branches:** 23
+- **Size:** 5.3M
+- **Duration:** 10.58s
+- **Findings:** 0
+
+*No secrets detected.*
+
+---
+
